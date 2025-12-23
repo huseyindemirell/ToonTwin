@@ -1,0 +1,7 @@
+{
+  "name": "ToonTwin",
+  "description": "Turn your selfies into amazing cartoon characters using Gemini 2.5.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
